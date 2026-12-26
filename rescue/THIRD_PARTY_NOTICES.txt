@@ -24,6 +24,32 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 
+fflate 0.8.4
+https://github.com/101arrowz/fflate
+
+The MIT License
+
+Copyright (c) 2026 Arjun Barrett
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
 meshoptimizer 1.3.0
 https://github.com/zeux/meshoptimizer
 
@@ -99,13 +125,16 @@ https://polyhaven.com/a/overcast_soil_puresky
 Character materials – public domain (CC0 1.0)
 https://creativecommons.org/publicdomain/zero/1.0/
 
-Head (Sculpting) – Realistic · Dan Ulrich / Blender Studio
-Neutral head geometry, cropped, simplified and reshaped for fictional adults.
-https://commons.wikimedia.org/wiki/File:Head_(Sculpting)_-_Realistic_by_Dan_Ulrich_(CC0).stl
+Vitruvian  ·  Sean Buckley and Olaf Delgado-Friedrichs
+Head topology, expression shapes, oral geometry, skin and mouth material data.
+Derived from CharMorph-Vitruvian, revision c252d1fc7f00ba59d87b66b3d32fa3471fc6ee44.
+https://github.com/Upliner/CharMorph-Vitruvian
+https://github.com/Upliner/CharMorph-Vitruvian/blob/c252d1fc7f00ba59d87b66b3d32fa3471fc6ee44/config.yaml
 
-MakeHuman Community · MakeHuman system assets, CC0 release (September 2020)
-The facial regions of three age-specific skin materials are resampled and remapped.
-https://static.makehumancommunity.org/assets/assetpacks/makehuman_system_assets.html
+Original fictional cast
+The four adult identities use original reference plates generated with OpenAI
+ImageGen. Individual colour, tangent normal and roughness maps were baked for
+the articulated figures. No photographic likeness of an actor was sourced.
 
 Title lettering
 Noto Serif KR · Noto Project (SIL Open Font License 1.1)
