@@ -142,7 +142,16 @@ body:not(.ready) #tools{visibility:hidden}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
-<meta property="og:title" content="백파곶 · 등대의 저녁"><meta property="og:type" content="website"><meta property="og:description" content="노을에서 빗속의 푸른 밤까지, 등대섬을 돌아보는 실시간 3D 항해"><meta property="og:image" content="https://mj2017-zz.github.io/baekpa/evening.jpg"><meta name="twitter:card" content="summary_large_image"></head>
+<meta property="og:title" content="백파곶 · 등대의 저녁"><meta property="og:type" content="website"><meta property="og:description" content="노을에서 빗속의 푸른 밤까지, 등대섬을 돌아보는 실시간 3D 항해"><meta property="og:image" content="https://mj2017-zz.github.io/baekpa/evening.jpg"><meta name="twitter:card" content="summary_large_image"><style>
+#rescueGame{display:inline-flex;align-items:center;gap:10px;min-height:42px;padding:0 14px;color:var(--ink);text-decoration:none;pointer-events:auto;background:linear-gradient(110deg,#091b2a50,#13232a2e);border-radius:3px;border:1px solid #fff5;font:600 13px/1.2 var(--text);letter-spacing:.025em;margin-right:16px;text-shadow:0 1px 3px #0005}
+#rescueGame svg{width:13px;height:13px;fill:var(--sun);stroke:none}
+#rescueGame:hover,#rescueGame:focus-visible{color:var(--sun);border-color:currentColor}
+@media(max-width:940px){#rescueGame{font-size:12px;gap:7px;padding:0 10px;margin-right:8px}}
+@media(max-width:680px){#rescueGame{position:absolute;top:calc(100% + 14px);right:0;margin:0;min-height:36px}}
+@media(max-height:480px) and (min-width:544px){#rescueGame{position:static;margin-right:8px;min-height:33px}}
+@media(max-height:370px) and (max-width:543px){#rescueGame{top:calc(100% + 3px);min-height:30px}}
+</style>
+</head>
 <body>
 <main id="viewport" aria-label="백파곶 등대">
 <canvas id="scene" aria-label="파도가 바위에 부딪히는 해안의 등대. 드래그해 시선을 바꾸고 스크롤해 이동하세요."></canvas>
@@ -159,6 +168,7 @@ body:not(.ready) #tools{visibility:hidden}
      <span><strong>백파곶</strong><small lang="en">BAEKPA POINT</small></span>
    </button>
    <nav aria-label="보기와 촬영" class="actions">
+    <a href="./rescue/" id="rescueGame" aria-label="세 번째 불빛 구조 게임 플레이"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1L15 8 3 15Z"/></svg>구조 게임 플레이</a>
     <button id="freeze" title="멈추기 · Space" aria-label="멈추기" aria-keyshortcuts="Space"><svg class="pause" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-pause"/></svg><svg class="play" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-play"/></svg></button>
     <button id="take" title="풍경 사진 저장 · P" aria-label="풍경 사진 저장" aria-keyshortcuts="P"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-camera"/></svg></button>
     <button id="hide" title="화면 표시 숨기기 · H" aria-label="화면 표시 숨기기" aria-keyshortcuts="H"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-hide"/></svg></button>
